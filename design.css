@@ -1,0 +1,35 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; background: #d8d9db; color: #84a7d4; line-height: 1.6; }
+
+/* Change your theme colour here only */
+:root { --accent: #38bdf8; }
+
+.navbar { position: fixed; top: 0; width: 100%; display: flex;
+  justify-content: space-between; padding: 16px 8%; background: #0f172acc; }
+.navbar a { color: #e2e8f0; text-decoration: none; margin-left: 20px; }
+.navbar a:hover, .logo { color: var(--accent); }
+
+section { padding: 100px 8% 60px; }
+section h2 { color: var(--accent); margin-bottom: 20px; }
+
+.hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+.hero h1 { font-size: 3rem; }
+
+.btn { display: inline-block; padding: 10px 22px; margin: 20px 10px 0 0;
+  background: var(--accent); color: #5e80d1; border-radius: 6px; text-decoration: none; }
+.btn.outline { background: none; border: 2px solid var(--accent); color: var(--accent); }
+
+.profile-pic { width: 160px; border-radius: 50%; margin-bottom: 16px; }
+
+.skill-list span { display: inline-block; padding: 8px 16px; margin: 6px;
+  border: 1px solid var(--accent); border-radius: 20px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.card { background: #1e293b; padding: 20px; border-radius: 10px; }
+.card a, #contact a { color: var(--accent); margin-right: 12px; }
+
+.item { border-left: 3px solid var(--accent); padding-left: 16px; margin-bottom: 20px; }
+footer { text-align: center; padding: 20px; background: #020617; }
+
+@media (max-width: 600px) { .navbar nav { display: none; } .hero h1 { font-size: 2rem; } }
